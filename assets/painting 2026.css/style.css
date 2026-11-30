@@ -1,0 +1,295 @@
+        *{
+ margin : 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+/*메인메뉴*/
+.mainmenu {
+    display: flex;
+    justify-content: space-between;
+    width: 98%;
+}
+
+.mainmenu a{
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    margin-top: 15px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+body {
+    margin: 0;
+}
+
+/*카테고리*/
+.page-layout {
+    display: flex;
+    flex-direction: column; /* 추가 */
+    align-items: stretch;
+    gap: 30px;
+    padding: 30px 10px;
+    width: 100%;
+}
+
+.artworks {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+
+/*카테고리 문 아이콘*/
+.category-icon {
+    width: 50px;
+    height: auto;
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+
+.artworks a{
+    font-size: 15px;
+    color: black;
+    text-decoration: none;   
+}
+
+.painting p {
+        text-decoration: underline;
+    }
+
+
+.category-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+    width: max-content;
+}
+
+.category-row > div {
+    flex-shrink: 0;
+}
+
+.years {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin-left: 0px;
+}
+
+
+/*.years {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: -5px;
+    margin-left: 12px;
+}
+
+.years a {
+    font-size: 14px;
+}*/
+
+
+
+.years a.active {
+    color: lightblue;
+    
+}
+
+.painting p {
+        text-decoration: underline;
+    }
+
+/*.dummy {margin-top: 1000px;}*/
+
+
+/* 작품 전체 영역 */
+.painting-gallery {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    margin-top: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.painting-gallery img {
+    display: block;
+    max-width: 100%;
+}
+
+.painting-item1-samaknight img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    
+}
+.painting-item2-hotel img {
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.painting-item3-hisname img {
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.painting-item4-room img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.painting-item5-oe img {
+    width: 60%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.painting-item6-dance img {
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.painting-item7-ajo img {
+    width: 30%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.painting-item8-bythis img {
+    width: 70%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.painting-item9-still img {
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.painting-item10-ssuson img {
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.painting-item11-sason img {
+    width: 55%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.painting-item12-cye img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.painting-item13-samakday img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/*.bythis-still-series {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+.bythis-still-series > div {
+    flex: 1;
+    min-width: 0;
+}*/
+
+.ssu-sa-series {
+    display: flex;
+    gap: -50px;
+    align-items: flex-end;
+}
+.ssu-sa-series > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.painting-item1-fromthere img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    
+}
+.painting-item2-waiting img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.painting-item2-ajo img {
+    width: 90%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/* 오른쪽 하단 아이콘 버튼 */
+/*.popup {
+    position: fixed;
+    right: 10px;
+    bottom: 35px;
+    z-index: 100;
+
+    display: block;
+}
+
+.popup img {
+    width: 100px;
+    height: auto;
+    display: block;
+
+    transition: 0.3s;
+}*/
+
+/* 마우스 올렸을 때 */
+/*.next-popup:hover img {
+    transform: scale(1.1);
+}*/
+
+
+@media screen and (max-width: 704px) {.painting-gallery {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .painting-item:nth-child(n) {
+        grid-column: span 1;
+        aspect-ratio: 3 / 4;
+    }
+
+    .painting-menu {
+        padding: 25px 4%;
+    }
+}

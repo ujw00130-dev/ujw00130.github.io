@@ -1,0 +1,271 @@
+		*{
+ margin : 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+/*메인메뉴*/
+.mainmenu {
+	display: flex;
+	justify-content: space-between;
+	width: 98%;
+}
+
+.mainmenu a{
+	font-size: 16px;
+	color: black;
+	text-decoration: none;
+    margin-top: 15px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+body {
+    margin: 0;
+}
+
+/*카테고리*/
+.page-layout {
+    display: flex;
+    flex-direction: column; /* 추가 */
+    align-items: stretch;
+    gap: 30px;
+    padding: 30px 10px;
+    width: 100%;
+}
+
+.artworks {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+
+/*카테고리 문 아이콘*/
+.category-icon {
+    width: 50px;
+    height: auto;
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+
+.artworks a{
+	font-size: 15px;
+	color: black;
+	text-decoration: none;   
+}
+
+.drawing p {
+        text-decoration: underline;
+    }
+
+
+.category-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+    width: max-content;
+}
+
+.category-row > div {
+    flex-shrink: 0;
+}
+
+.years {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin-left: 90px;
+}
+
+.years a.active {
+    color: lightblue;
+    
+}
+
+.date p {font-size: 15px;
+margin-top: 20px;
+margin-bottom: 0px;
+margin-left: 200px;
+}
+
+
+/* 작품 전체 영역 */
+/* 드로잉 갤러리 */
+/*.drawing-gallery {
+    flex: 1;
+    min-width: 0;
+
+    margin-top: 60px;
+    margin: 0;
+    padding-right: 50px; 
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+   
+    column-gap: 10px; 
+    row-gap: 10px;
+}
+
+
+
+.drawing-item1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.drawing-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.drawing-item-v {
+    grid-column: span 2;
+}
+.drawing-item-v img {
+    width: 85%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.drawing-item-j {
+    grid-column: span 2;
+}
+.drawing-item-j img {
+    width: 85%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.drawing-item-p {
+    grid-column: span 2;
+}
+.drawing-item-p img {
+    width: 80%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 100px;
+}
+
+.drawing-item-p-n img {
+    width: 145%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.drawing-item-n-my {
+    grid-column: span 2;
+}
+.drawing-item-n-my img {
+    width: 80%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 0px;
+}
+
+.drawing-item-g-m img {
+    width: 145%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: -80px;
+}
+
+.drawing-item-g {
+    grid-column: span 2;
+}
+.drawing-item-g img {
+    width: 80%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 0px;
+}
+
+.drawing-item-m-p img {
+    width: 160%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: -100px;
+}
+
+.drawing-item-s-v {
+    grid-column: span 2;
+}
+.drawing-item-s-v img {
+    width: 90%;
+    height: auto;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+.drawing-item-s-s img {
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+.drawing-item-s-p {
+    grid-column: span 2;
+}
+.drawing-item-s-p img {
+    width: 90%;
+    height: auto;
+    margin-top: 50px;
+    margin-left: 60px;
+}
+.drawing-item-w img {
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.drawing-item-a img {
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 70px;
+}*/
+.drawing-gallery {
+    column-count: 2;
+    column-gap: 50px;
+    margin-top: 50px;
+
+    flex: 1;
+    min-width: 0;
+    padding-right: 50px;
+}
+
+.drawing-item {
+    break-inside: avoid;
+    margin-bottom: 50px;
+}
+
+.drawing-item img {
+    width: 90%;
+    height: auto;
+    display: block;
+}
+
+
+
+@media screen and (max-width: 704px) {.painting-gallery {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .painting-item:nth-child(n) {
+        grid-column: span 1;
+        aspect-ratio: 3 / 4;
+    }
+
+    .painting-menu {
+        padding: 25px 4%;
+    }
+}
